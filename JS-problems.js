@@ -210,3 +210,119 @@
 // console.log(isLightOn);
 
 // 28
+
+// let isRaining = false;
+
+// console.log(isRaining); 
+
+// 29
+
+// let isLightOn = true;
+
+// console.log(!isLightOn);
+
+// 30
+
+// const ageLim = 12;
+// let age = 13;
+
+// if (age >= ageLim) {
+//   approved = true;
+// }
+
+// console.log(approved);
+
+// 31
+
+// let money = 5000;
+// let price = 3500;
+
+// if (money >= price) {
+//   console.log("Мөнгө хүрнэ.");
+// }
+
+// else {
+//   console.log("Мөнгө хүрэхгүй.");
+// }
+
+// 32
+
+// let temperature = -5;
+
+// if (temperature < 0) {
+//   console.log("0-аас доош хүйтэн байна.");
+// }
+
+// 33
+
+// let score = 60;
+// let pass = 60;
+
+// if (score >= pass) {
+//   console.log("Тэнцсэн");
+// }
+
+// 34
+
+// let heightLim = 150;
+// let height = 145;
+
+// if (height <= heightLim) {
+//   console.log("Шаардлага хангана.");
+// }
+
+// 35
+
+// let answer = 15;
+// let a = 7+8;
+
+// if (a == answer) {
+//   console.log("Тэнцүү");
+// }   
+
+// 36
+
+// selectedColor = "ногоон"
+// color = "ногоон"
+
+// if (selectedColor == color) {
+//   console.log("Өнгө мөн байна.");
+// }
+
+// 37
+
+// let username = "tugu"
+
+// if (username !== "") {
+//     console.log("Хэрэглэгчийн нэр оруулсан байна.");
+// }
+
+// 38
+
+// let myScore = 120;
+// let friendScore = 100;
+
+// if (myScore > friendScore) {
+//   console.log("Би илүү оноо авсан байна.");
+// }   
+
+// 39
+
+// let word = "Сургууль";
+// console.log(word.length);
+
+// 40
+
+// let word = "hello";
+// console.log(word.toUpperCase());
+
+// 41
+
+// let word = "JAVASCRIPT"
+// console.log(word.toLowerCase());
+
+// 42
+
+let word = "Ном";
+console.log(word[0]);
+
