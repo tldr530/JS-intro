@@ -213,7 +213,7 @@
 
 // let isRaining = false;
 
-// console.log(isRaining); 
+// console.log(isRaining);
 
 // 29
 
@@ -278,7 +278,7 @@
 
 // if (a == answer) {
 //   console.log("Тэнцүү");
-// }   
+// }
 
 // 36
 
@@ -304,7 +304,7 @@
 
 // if (myScore > friendScore) {
 //   console.log("Би илүү оноо авсан байна.");
-// }   
+// }
 
 // 39
 
@@ -323,6 +323,7 @@
 
 // 42
 
-let word = "Ном";
-console.log(word[0]);
+// let word = "Ном";
+// console.log(word[0]);
 
+// 43
