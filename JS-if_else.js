@@ -209,3 +209,134 @@
 // }
 
 // 17
+
+// const speed = 75;
+
+// if (speed > 60) {
+//   console.log("Overspeeding");
+// } else if (speed < 60) {
+//   console.log("Safe speed");
+// } else {
+//   console.log("Speed limit");
+// }
+
+// 18
+
+// const score = 92;
+
+// if (score >= 95) {
+//   console.log("A+");
+// } else if (score >= 90) {
+//   console.log("A");
+// } else if (score >= 80) {
+//   console.log("B");
+// } else if (score >= 70) {
+//   console.log("C");
+// } else if (score >= 60) {
+//   console.log("D");
+// } else console.log("F");
+
+// 19
+
+// const number = 35;
+
+// if (number >= 20 && number <= 50) {
+//   console.log("The number is in range.");
+// } else {
+//   console.log("The number is not in range.");
+// }
+
+// 20
+
+// const guess = 30;
+// const correct = 25;
+
+// if (guess > correct) {
+//   console.log("Too high");
+// } else if (guess < correct) {
+//   console.log("Too low");
+// } else {
+//   console.log("Correct");
+// }
+
+// 21
+
+// const purchaseAmount = 85000;
+
+// if (purchaseAmount >= 100000) {
+//   console.log("Free delivery");
+// } else {
+//   console.log("Delivery fee: 5000");
+// }
+
+// 22
+
+// const month = 0;
+
+// if (month > 12 || month < 1) {
+//   console.log("Inavlid month");
+// } else if (month == 4 || month == 6 || month == 9 || month == 11) {
+//   console.log("30 days");
+// } else if (month == 2) {
+//   console.log("28 or 29 days");
+// } else {
+//   console.log("31 days");
+// }
+
+// 23
+
+// const points = 1200;
+
+// if (points >= 2000) {
+//   console.log("Diamond");
+// } else if (points >= 1500) {
+//   console.log("Platinum");
+// } else if (points >= 1000) {
+//   console.log("Gold");
+// } else if (points >= 500) {
+//   console.log("Silver");
+// } else {
+//   console.log("Bronze");
+// }
+
+// 24
+
+// const a = 10;
+// const b = 20;
+// const c = 30;
+
+// if (a < b && b < c) {
+//   console.log("Ascending order");
+// } else {
+//   console.log("not asc");
+// }
+
+// 25
+
+// const age = 20;
+
+// if (age >= 18) {
+//   console.log("Adult");
+// } else if (age < 18) {
+//   console.log("Minor");
+// } else {
+//   console.log("Invalid age");
+// }
+
+// 26
+
+// const number = 150;
+
+// if (number > 0 && number < 100) {
+//   console.log("Small positive number");
+// } else if (number === 100) {
+//   console.log("Exactly 100");
+// } else if (number > 100) {
+//   console.log("Large number");
+// } else if (number === 0) {
+//   console.log("Zero");
+// } else {
+//   console.log("Negative number");
+// }
+
+// 27
