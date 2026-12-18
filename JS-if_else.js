@@ -345,12 +345,12 @@
 // let total;
 
 // if (units <= 100) {
-//     total = units * 100; 
+//     total = units * 100;
 //     console.log("Total Payment:", total);
 // } else if (units <= 200) {
-//     total = units * 150; 
+//     total = units * 150;
 //     console.log("Total Payment:", total);
-// } else {total = units * 200; 
+// } else {total = units * 200;
 //     console.log("Total Payment:", total);
 // }
 
@@ -364,16 +364,17 @@ let at = a - target;
 let bt = b - target;
 
 if (at < 0) {
-    at = at * -1;
+  at = at * -1;
 }
 
 if (bt < 0) {
-    bt = bt * -1;
+  bt = bt * -1;
 }
 
 if (at < bt) {
-    console.log(a, "is closer to target");
+  console.log(a, "is closer to target");
 } else if (bt < at) {
-    console.log(b, "is closer to target");
-} else {console.log("Just in the middle");
+  console.log(b, "is closer to target");
+} else {
+  console.log("Just in the middle");
 }
