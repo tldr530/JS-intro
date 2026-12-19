@@ -327,3 +327,7 @@
 // console.log(word[0]);
 
 // 43
+
+const text = "randomtext"
+
+console.log(text.charAt(0), text.charAt(text.length-1), text.length);
