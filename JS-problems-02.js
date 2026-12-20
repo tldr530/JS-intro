@@ -381,3 +381,101 @@
 
 // 26
 
+// let a = 2;
+// let b = 4;
+// let c = 8;
+
+// if (a % 2 == 0 && b % 2 == 0 && c % 2 == 0) {
+//     console.log("true");    
+// } else {console.log("false");
+// }
+
+// 27
+
+// let a = -3;
+// let b = 1;
+// let c = 7;
+
+// if (a < 0 || b < 0 || c < 0) {
+//     console.log("True");    
+// } else {
+//     console.log("False");    
+// }
+
+// 28
+
+// let number = 72;
+// let a = number % 10;
+// // console.log(a);
+
+// let b = Math.floor(number / 10);
+// // console.log(b);
+
+// console.log(a*10 + b);
+
+// 29
+
+// let number = 23;
+
+// let a = number % 10;
+// console.log(a);
+
+// let b = Math.floor(number / 10);
+// console.log(b);
+
+// console.log(a*b);
+
+// 30
+
+// let year = 2026;
+
+// if (year % 400 == 0) {
+//     console.log("Өндөр жил");    
+// } else if (year % 4 == 0 && year % 100 != 0) {
+//     console.log("Өндөр жил");    
+// } else {
+//     console.log("Өндөр жил биш");    
+// }
+
+// 31
+
+// let elapsed = Date.now();
+
+// console.log(elapsed);
+
+// 32
+
+// let a = 9;
+// let b = 4;
+// let c = 7;
+
+// ab = a - b;
+// ac = a - c;
+
+// ba = b - a;
+// bc = b - c;
+
+// if (ab < 0 && ac < 0){
+//     console.log(a);    
+// } else if (ba < 0 && bc < 0){
+//     console.log(b);    
+// } else {console.log(c);
+// }
+
+// -----mathfloor
+
+// let a = 9;
+// let b = 4;
+// let c = 7;
+
+// console.log(Math.min(a, b, c));
+
+// 33
+
+let a = 8;
+let b = 3;
+let c = 5;
+
+result = Math.max(a, b, c) - Math.min(a, b, c)
+
+console.log(result);
