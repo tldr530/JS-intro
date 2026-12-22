@@ -157,3 +157,12 @@
 // ----------------HARD-----------------
 
 // 01
+
+// original = ["Бат", "Ану", "Болд"];
+// copy = [...original];
+// original[0] = "Сараа";
+
+// console.log(copy);
+// console.log(original);
+
+// 02;
