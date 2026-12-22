@@ -58,14 +58,13 @@
 // 07
 
 // const cartItem = { name: "Shoes", price: 3000, qty: 2 };
-
 // let total = cartItem.price * cartItem.qty;
 
 // if (total > 5000) {
-//   total = total - total * 0.1;
-//   console.log(total);
+//     total = total - (total * 0.1);
+//     console.log(total);    
 // } else {
-//   console.log(total);
+//     console.log(total);    
 // }
 
 // 08
@@ -73,25 +72,24 @@
 // const account = { username: "bat01", role: "editor" };
 
 // switch (account.role) {
-//   case "admin":
-//     console.log("Full access");
-//     break;
-//   case "editor":
-//     console.log("Can edit");
-//     break;
-//   case "viewer":
-//     console.log("Read only");
-//     break;
-//   default:
-//     console.log("Unkniwn role");
+//     case "admin":
+//         console.log("Full access");
+//         break;
+//     case "editor":
+//         console.log("Can edit");
+//         break;
+//     case "viewer":
+//         console.log("Read only");
+//         break;
+//     default:
+//         console.log("Unknown role");
 // }
 
 // 09
 
-// const person = { firstName: "Temuulen", lastName: "Batbayar" };
+const person = { firstName: "Temuulen", lastName: "Batbayar" }; 
 
-// fullName = `${person.firstName} ${person.lastName}`.toUpperCase();
-// length = fullName.length;
+let fullName = `${person.firstName} ${person.lastName}`
 
-// console.log(fullName);
-// console.log(length);
+console.log(fullName.toUpperCase());
+console.log(fullName.length);
