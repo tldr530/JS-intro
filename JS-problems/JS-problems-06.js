@@ -70,11 +70,67 @@
 
 // 10
 
-let numbers = [5, 10, 15, 20];
-let sum = 0;
+// let numbers = [5, 10, 15, 20];
+// let sum = 0;
 
-for (i = 0; i < numbers.length; i++) {
-  sum += numbers[i];
+// for (i = 0; i < numbers.length; i++) {
+//   sum += numbers[i];
+// }
+
+// console.log(sum);
+
+// 11
+
+// let numbers = [10, 20, 30, 40];
+
+// let sum = 0;
+
+// for (i = 0; i < numbers.length; i++) {
+//   sum = sum + numbers[i];
+// }
+
+// average = sum / numbers.length;
+
+// console.log(average);
+
+// 12
+
+// let word = "school";
+
+// let count = 0;
+
+// for (i = 0; i < word.length; i++) {
+//   // console.log(word.charAt(i));
+//   count += 1;
+// }
+
+// console.log(count);
+
+// 13
+
+// let numbers = [3, 8, 12, 5, 6, 7];
+// let count = 0;
+
+// for (i = 0; i < numbers.length; i++) {
+//   if (numbers[i] % 2 === 0) {
+//     count += 1;
+//   }
+// }
+
+// console.log(count);
+
+// 14
+
+// for (i = 1; i <= 50; i++) {
+//   if (i % 3 === 0) {
+//     console.log(i);
+//   }
+// }
+
+// 15
+
+for (i = 1; i <= 100; i++) {
+  if (i % 3 === 0 && i % 5 === 0) {
+    console.log(i);
+  }
 }
-
-console.log(sum);
